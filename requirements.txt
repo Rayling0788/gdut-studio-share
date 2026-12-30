@@ -1,0 +1,4 @@
+httpx==0.28.1
+pydantic[email]>=2.13.4,<3
+pycryptodome==3.23.0
+gduter-py @ https://github.com/GDUTMeow/gduter-py/archive/66472a86093785680e6abde75d3ca2d92eccc4b7.zip
